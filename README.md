@@ -9,6 +9,8 @@ Creative mode doesn't work (I'm too lazy to fix it)
 
 Late game (DONE)
 
+SAFEZONE (DONE)
+
 Solo with bots (bot bugs, but solo works)
 
 Building/mats work, but with bugs
